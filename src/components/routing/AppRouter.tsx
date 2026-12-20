@@ -53,6 +53,13 @@ import AncientTraditions from "@/pages/ancient/Traditions";
 import AncientCalendar from "@/pages/ancient/Calendar";
 import { AncientLibraryProvider } from "@/ancientLibrary";
 
+// Parish pages
+import ParishOverview from "@/pages/parish/Overview";
+import ParishPlots from "@/pages/parish/Plots";
+import ParishNeighbors from "@/pages/parish/Neighbors";
+import ParishCalendar from "@/pages/parish/Calendar";
+import ParishReport from "@/pages/parish/Report";
+
 // Coordinator pages
 import CoordinatorDashboard from "@/pages/coordinator/Dashboard";
 import CoordinatorGardenDetail from "@/pages/coordinator/GardenDetail";
@@ -113,6 +120,13 @@ export function AppRouter() {
         <Route path="coordinator/visits" element={<CoordinatorVisitLog />} />
         <Route path="coordinator/route" element={<CoordinatorRouteOptimizer />} />
         <Route path="coordinator/reports" element={<CoordinatorReports />} />
+
+        {/* Parish garden */}
+        <Route path="parish" element={<ParishOverview />} />
+        <Route path="parish/plots" element={<ParishPlots />} />
+        <Route path="parish/neighbors" element={<ParishNeighbors />} />
+        <Route path="parish/calendar" element={<ParishCalendar />} />
+        <Route path="parish/report" element={<ParishReport />} />
 
         {/* Community */}
         <Route path="community/people" element={<People />} />

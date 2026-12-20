@@ -69,6 +69,18 @@ export function Sidebar() {
     });
   }
 
+  // Parish garden section
+  sections.push({
+    title: t("nav.parish"),
+    items: [
+      { label: t("nav.parish_overview"), route: "/app/parish" },
+      { label: t("nav.parish_plots"), route: "/app/parish/plots" },
+      { label: t("nav.parish_neighbors"), route: "/app/parish/neighbors" },
+      { label: t("nav.parish_calendar"), route: "/app/parish/calendar" },
+      { label: t("nav.parish_report"), route: "/app/parish/report" },
+    ],
+  });
+
   // Stewardship section (new resilience features)
   sections.push({
     title: "Stewardship",
