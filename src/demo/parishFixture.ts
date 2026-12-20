@@ -1,11 +1,11 @@
 /**
- * Demo parish fixture — Holy Innocents, Long Beach (pilot parish).
+ * Demo parish fixture — St. Fiacre Parish, Long Beach (fictional demo parish).
  * Lets parish pages render standalone in demo mode, like DEMO_COMMUNITY.
  * All people are invented demo records.
  */
 export const DEMO_PARISH = {
   id: "demo-parish",
-  name: "Holy Innocents",
+  name: "St. Fiacre Parish",
   city: "Long Beach, CA",
   diocese: "Archdiocese of Los Angeles",
   pastoralRegion: "San Pedro",
